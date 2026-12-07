@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Line icons on a 24x24 grid. Stroke, fill and size are set in main.css (.icon). -->
+
+  <!-- Services -->
+  <symbol id="i-building" viewBox="0 0 24 24">
+    <path d="M5 21V4.5L12 3l7 1.5V21"/><path d="M3 21h18"/><path d="M9 8h2M13 8h2M9 12h2M13 12h2"/><path d="M10 21v-4h4v4"/>
+  </symbol>
+  <symbol id="i-masonry" viewBox="0 0 24 24">
+    <path d="M3 5h18v14H3z"/><path d="M3 9.67h18M3 14.33h18"/><path d="M9 5v4.67M15 5v4.67M6 9.67v4.66M12 9.67v4.66M18 9.67v4.66M9 14.33V19M15 14.33V19"/>
+  </symbol>
+  <symbol id="i-roof" viewBox="0 0 24 24">
+    <path d="M2.5 12.5 12 4l9.5 8.5"/><path d="M6.5 11.2 12 6.3l5.5 4.9"/><path d="M5.5 12V20h13v-8"/>
+  </symbol>
+  <symbol id="i-trowel" viewBox="0 0 24 24">
+    <path d="M3.5 20.5 9.5 8l7 7z"/><path d="M13 11.5 19 5.5"/><path d="M17.5 4l3 3"/>
+  </symbol>
+  <symbol id="i-door" viewBox="0 0 24 24">
+    <path d="M4 21V3h10v18"/><path d="M2 21h20"/><path d="M11 12h.01"/><path d="M17 9h4v7h-4z"/>
+  </symbol>
+  <symbol id="i-roller" viewBox="0 0 24 24">
+    <path d="M5 3h12v5H5z"/><path d="M17 5.5h2.5v6H11v3"/><path d="M9.5 14.5h3v6h-3z"/>
+  </symbol>
+  <symbol id="i-floor" viewBox="0 0 24 24">
+    <path d="M2.5 18 6 7h12l3.5 11z"/><path d="M4.2 12.5h15.6"/><path d="M10 7 8.2 18M14 7l1.8 11"/>
+  </symbol>
+  <symbol id="i-hardhat" viewBox="0 0 24 24">
+    <path d="M10 10V5.5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1V10"/><path d="M14 6.2a6 6 0 0 1 6 6V15"/><path d="M4 15v-3a6 6 0 0 1 6-5.8"/><rect x="2" y="15" width="20" height="4" rx="1"/>
+  </symbol>
+
+  <!-- Interface and content -->
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-6 4z"/><path d="M9 10.5h.01M12 10.5h.01M15 10.5h.01"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><path d="M12 12.2a2.7 2.7 0 1 0 0-5.4 2.7 2.7 0 0 0 0 5.4z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18v14H3z"/><path d="M3 7l9 7 9-7"/></symbol>
+  <symbol id="i-blueprint" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 9v11"/><path d="M12.5 13h4M12.5 16.5h4"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M3 17 17 3l4 4L7 21z"/><path d="M7.5 12.5l2 2M10.5 9.5l2 2M13.5 6.5l2 2"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><path d="M12 14a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11z"/><path d="M8.5 13.2 7 21l5-3 5 3-1.5-7.8"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5z"/><path d="M3 12.5l9 5 9-5"/><path d="M3 16.5l9 5 9-5"/></symbol>
+</svg>

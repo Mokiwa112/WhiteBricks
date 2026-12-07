@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640">
+  <!--
+    TEMPORARY hero artwork: an architectural line drawing in the brand palette.
+    It is an illustration, not a photograph, and does not depict any WhiteBricks project.
+    Replace with a real optimized photograph when one is available.
+  -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#D5B98A" stroke-opacity=".10" stroke-width="1"/>
+    </pattern>
+    <pattern id="bricks" width="40" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 .75H40M0 12.75H40M20 .75V12.75M0 12.75V24.75" fill="none" stroke="#D5B98A" stroke-opacity=".6" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="640" rx="16" fill="#2B4A40"/>
+  <rect width="800" height="640" rx="16" fill="url(#grid)"/>
+
+  <g fill="none" stroke="#D5B98A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- ground -->
+    <path d="M50 520H750"/>
+
+    <!-- main house: walls, roof, chimney -->
+    <path d="M200 520V250H560V520"/>
+    <path d="M176 250 380 140 584 250"/>
+    <path d="M200 250 380 153 560 250" stroke-opacity=".55"/>
+    <path d="M470 188V148H500V205"/>
+    <path d="M200 385H560" stroke-opacity=".6"/>
+
+    <!-- upper windows -->
+    <rect x="250" y="285" width="60" height="64" fill="#D5B98A" fill-opacity=".12"/>
+    <rect x="450" y="285" width="60" height="64" fill="#D5B98A" fill-opacity=".12"/>
+    <path d="M280 285V349M250 317H310M480 285V349M450 317H510" stroke-width="1.75"/>
+
+    <!-- lower windows and door -->
+    <rect x="250" y="420" width="60" height="64" fill="#D5B98A" fill-opacity=".12"/>
+    <rect x="450" y="420" width="60" height="64" fill="#D5B98A" fill-opacity=".12"/>
+    <path d="M280 420V484M250 452H310M480 420V484M450 452H510" stroke-width="1.75"/>
+    <rect x="350" y="418" width="60" height="102"/>
+    <path d="M398 470h.01" stroke-width="6"/>
+
+    <!-- side extension -->
+    <path d="M560 520V410H690V520"/>
+    <path d="M552 410H698"/>
+    <rect x="590" y="440" width="70" height="50" fill="#D5B98A" fill-opacity=".12"/>
+
+    <!-- tower crane -->
+    <path d="M725 520V120M745 520V120"/>
+    <path d="M725 520 745 480 725 440 745 400 725 360 745 320 725 280 745 240 725 200 745 160 725 120" stroke-width="1.5" stroke-opacity=".7"/>
+    <path d="M725 120 735 72 745 120"/>
+    <path d="M590 112H785"/>
+    <path d="M735 72 600 112M735 72 780 112" stroke-width="1.5" stroke-opacity=".7"/>
+    <path d="M628 112V190"/>
+    <path d="M618 190h20v12h-20z"/>
+
+    <!-- dimension lines -->
+    <path d="M200 560H560M200 548V572M560 548V572"/>
+    <path d="M212 553 200 560 212 567M548 553 560 560 548 567" stroke-width="2"/>
+    <path d="M170 250V520M158 250H182M158 520H182"/>
+    <path d="M163 262 170 250 177 262M163 508 170 520 177 508" stroke-width="2"/>
+
+    <!-- centre line -->
+    <path d="M380 108V600" stroke-dasharray="14 8 3 8" stroke-opacity=".35" stroke-width="1.5"/>
+
+    <!-- title block (no text) -->
+    <path d="M560 584h190v36H560zM640 584v36M560 602h190" stroke-width="1.5" stroke-opacity=".6"/>
+  </g>
+
+  <!-- brick wall under construction -->
+  <g transform="translate(40 424)">
+    <rect width="100" height="96" fill="url(#bricks)"/>
+    <rect width="100" height="96" fill="none" stroke="#D5B98A" stroke-width="2.5"/>
+  </g>
+</svg>
